@@ -1,0 +1,11 @@
+from tkinter import *
+from tkinter import ttk
+
+def iniciar_figura_nova(event):
+    global figura_nova
+    if figura_nova == 'Linha':
+        figura_nova = ("linha", (event.x, event.y, event.x, event.y))
+    elif figura_nova == 'Circulo':
+        figura_nova = ("circulo", (event.x, event.y, event.x, event.y))
+    elif figura_nova == 'Oval':
+        figura_nova = ("oval", (event.x, event.y, event.x, event.y))
